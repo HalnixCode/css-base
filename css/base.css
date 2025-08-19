@@ -1,0 +1,63 @@
+/* ===========================
+   1. Importa Modern Normalize
+   =========================== */
+@import url("https://cdn.jsdelivr.net/npm/modern-normalize/modern-normalize.css");
+
+/* ===========================
+   2. Ajustes universales
+   =========================== */
+*, *::before, *::after {
+  box-sizing: border-box; /* más fácil calcular medidas */
+  margin: 0;
+  padding: 0;
+}
+
+/* ===========================
+   3. Estilos del body
+   =========================== */
+body {
+  min-height: 100vh;
+  font-family: system-ui, sans-serif; /* tipografía nativa del sistema */
+  line-height: 1.5; /* mejor legibilidad */
+  -webkit-font-smoothing: antialiased; /* suaviza tipografía en Mac */
+  background-color: #f9fafb; /* fondo claro por defecto */
+  color: #111827; /* texto oscuro */
+}
+
+/* ===========================
+   4. Imágenes y multimedia
+   =========================== */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* ===========================
+   5. Formularios
+   =========================== */
+input, button, textarea, select {
+  font: inherit; /* heredan tipografía */
+}
+
+/* Botones: eliminamos estilos feos de navegador */
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* ===========================
+   6. Listas
+   =========================== */
+ul, ol {
+  list-style: none; /* sin bullets por defecto */
+  padding-left: 0;
+}
+
+/* ===========================
+   7. Links
+   =========================== */
+a {
+  color: inherit; /* heredan color del texto */
+  text-decoration: none;
+}
